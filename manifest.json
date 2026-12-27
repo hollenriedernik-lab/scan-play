@@ -1,0 +1,1 @@
+{"name": "Scan & Play", "short_name": "Scan & Play", "start_url": "./", "display": "standalone", "background_color": "#1c0540", "theme_color": "#2b0a5e", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
